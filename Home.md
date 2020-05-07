@@ -4,3 +4,4 @@ Welcome to the groceries wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
++ [Routes](routes)
